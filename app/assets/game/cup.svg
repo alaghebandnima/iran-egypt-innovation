@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" fill="none" aria-hidden="true">
+<defs>
+ <radialGradient id="halo"><stop stop-color="#b490ff"/><stop offset=".52" stop-color="#7940ff" stop-opacity=".6"/><stop offset="1" stop-color="#5221da" stop-opacity="0"/></radialGradient>
+ <linearGradient id="metal" x2="1" y2=".21"><stop stop-color="#e67710"/><stop offset=".17" stop-color="#ffbe30"/><stop offset=".33" stop-color="#fff5a5"/><stop offset=".55" stop-color="#ffd54a"/><stop offset=".82" stop-color="#ff9710"/><stop offset="1" stop-color="#b74403"/></linearGradient>
+ <linearGradient id="brass" x2=".24" y2="1"><stop stop-color="#fffcbe"/><stop offset=".44" stop-color="#ffc32e"/><stop offset="1" stop-color="#d64903"/></linearGradient>
+ <linearGradient id="violet" x2=".86" y2=".88"><stop stop-color="#c5a6ff"/><stop offset=".24" stop-color="#8156f3"/><stop offset=".8" stop-color="#391ea3"/><stop offset="1" stop-color="#19134f"/></linearGradient>
+ <linearGradient id="orbit"><stop stop-color="#6fffff"/><stop offset=".48" stop-color="#6961ff"/><stop offset="1" stop-color="#ff8df4"/></linearGradient>
+ <path id="glint" d="M0-15Q1-1 12 0Q1 1 0 15Q-1 1-12 0Q-1-1 0-15" fill="#ffffec"/>
+ <path id="star" d="m0-45 14 29 32 5-23 23 5 31-28-15-28 15 5-31-23-23 32-5Z"/>
+ <path id="cupHandle" d="M159 124Q120 97 103 123C87 150 122 199 182 211" stroke-linecap="round"/>
+</defs>
+<ellipse cx="240" cy="210" rx="229" ry="207" fill="url(#halo)"/>
+<g stroke="url(#orbit)">
+ <circle cx="238" cy="201" r="151" opacity=".3" stroke-dasharray="2 6" stroke-width="2"/>
+ <circle cx="238" cy="201" r="160" opacity=".45"/>
+ <path d="M78 201a160 160 0 0 1 66-130M398 201a160 160 0 0 1-66 130" stroke-width="4"/>
+ <ellipse cx="240" cy="203" rx="218" ry="65" transform="rotate(-21 240 203)" stroke-width="2"/>
+</g>
+<g fill="#fa9a34"><path d="m92 63 17 10-6 10-16-11zM371 267l12 6-5 17-11-6zM285 28l11-6 5 11-11 5z"/></g>
+<path fill="#48faf0" d="m380 70 9-9 5 14-9 10zM92 271l10-8 9 10-10 9zM54 181l10-8 5 6-10 10z"/>
+<path fill="#f3a5fd" d="M146 288l12 6-4 9-12-5zM420 165l11 6-7 12-10-6zM197 37l10 4-6 8-8-4z"/>
+<g opacity=".8">
+ <path fill="#6552dd" d="M4 354 85 239l78 115zm79 0 60-80 68 80Z"/>
+ <path fill="#251a75" d="m85 239-17 115h95zm58 35-5 80h73Z"/>
+ <path d="m4 354 81-115 40 56 18-21 68 80" stroke="#ad9fff" stroke-width="2"/>
+ <path fill="#7365f5" d="M316 358q40-39 41-128l31-12 31 12q1 89 41 128h-48q-7-59-24-77-17 18-24 77Z"/>
+ <path fill="#302685" d="M388 218v63q17 18 24 77h48q-40-39-41-128Z"/>
+ <path d="M316 358q40-39 41-128l31-12 31 12q1 89 41 128m-108 0q6-66 36-92 30 26 36 92" stroke="#acabff" stroke-width="2"/>
+</g>
+<ellipse cx="242" cy="362" rx="225" ry="21" fill="#20135a" opacity=".7"/>
+<ellipse cx="242" cy="354" rx="154" ry="19" fill="#251462" stroke="url(#orbit)" stroke-width="3"/>
+<ellipse cx="242" cy="354" rx="119" ry="11" fill="#9361ff" opacity=".55"/>
+<g transform="rotate(7 240 211)">
+ <g stroke="#c0520f" stroke-width="19"><use href="#cupHandle"/><use href="#cupHandle" transform="translate(480 0) scale(-1 1)"/></g>
+ <g stroke="url(#brass)" stroke-width="13" transform="translate(0 -3)"><use href="#cupHandle"/><use href="#cupHandle" transform="translate(480 0) scale(-1 1)"/></g>
+ <path d="M218 226q18 48-37 67l118 0q-55-19-37-67" fill="url(#metal)"/>
+ <path d="M139 92q6 148 101 156 95-8 101-156Z" fill="url(#metal)" stroke="#ffb132" stroke-width="3"/>
+ <path d="M160 112q8 104 73 126-40-33-36-122" fill="#fffdb1" opacity=".62"/>
+ <path d="M329 116q-9 96-80 125 46-40 48-121" fill="#c74c09" opacity=".5"/>
+ <rect x="131" y="82" width="218" height="27" rx="12" fill="url(#metal)" stroke="#ffed96" stroke-width="3"/>
+ <path d="M144 89h178" stroke="#fffece" stroke-width="5" stroke-linecap="round"/>
+ <g transform="translate(240 168)"><use href="#star" fill="#cc580d" transform="translate(0 6)"/><use href="#star" fill="url(#violet)" stroke="#fff5bb" stroke-width="4"/><path d="M0-39 0 2-18 10-39-10-12-14Z" fill="#c9aeff" opacity=".65"/></g>
+ <rect x="208" y="243" width="64" height="16" rx="8" fill="url(#metal)"/>
+ <rect x="178" y="282" width="124" height="20" rx="9" fill="url(#metal)" stroke="#ffdb6a" stroke-width="3"/>
+ <path d="M179 299h122l14 42H165z" fill="url(#violet)" stroke="#9e89fe" stroke-width="3"/>
+ <rect x="197" y="307" width="86" height="23" rx="5" fill="url(#metal)"/>
+ <path d="M158 338h164v12H158z" fill="url(#metal)"/>
+ <use href="#glint" transform="translate(183 91) scale(2)"/><use href="#glint" transform="translate(261 306) scale(1.1)"/>
+</g>
+<use href="#glint" x="368" y="108"/><use href="#glint" x="138" y="219"/><use href="#glint" x="68" y="120"/><use href="#glint" x="328" y="260"/>
+</svg>

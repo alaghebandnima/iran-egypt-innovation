@@ -33,6 +33,9 @@ def font_faces():
 def theme_css(dark):
  tokens={'bg':'#101d30','panel':'#15263b','panel2':'#1b3048','text':'#edf3fb','muted':'#aebed2','line':'#334b67','accent':'#72c9f1','grid':'#2c4059','red':'#ff777e','redbg':'#402633','input':'#1b3048'} if dark else {'bg':'#f2f5fa','panel':'#ffffff','panel2':'#eaf0f7','text':'#1b314a','muted':'#526c85','line':'#d2ddeb','accent':'#086a9c','grid':'#dae4ef','red':'#bd243e','redbg':'#fff0f1','input':'#ffffff'}
  tokens['mode']='dark' if dark else 'light'
+ tokens['reading']='rtl' if language()=='fa' else 'ltr'
+ tokens['align']='right' if language()=='fa' else 'left'
+ tokens['green']='#83ff53' if dark else '#007d34'
  variables=';'.join('--'+k+':'+v for k,v in tokens.items())
  css='''<style>
 FONTFACES
@@ -156,16 +159,16 @@ h1,h2,h3,h4,h5,h6{font-family:"Vazirmatn",Arial,sans-serif!important;direction:l
  return css,tokens
 def decorate():return f'<div class="flag-layer flag-iran"><img src="{data_url("ir.svg")}" alt=""></div><div class="flag-layer flag-egypt"><img src="{data_url("eg.svg")}" alt=""></div><div class="brand-mark"><a href="https://mst.aut.ac.ir" target="_blank" rel="noopener noreferrer"><img src="{data_url("university_logo.jpg")}" alt="لوگوی دانشکده مدیریت، علم و فناوری دانشگاه صنعتی امیرکبیر"></a></div>'
 def countries():return '<div class="country-row">'+''.join(f'<span class="country-name"><img src="{data_url(c+".svg")}" alt="{n}">{n}</span>' for c,n in [('ir',country('IRN')),('eg',country('EGY'))])+'</div>'
-def table(headers,rows,red_cells=None):
+def table(headers,rows,red_cells=None,green_cells=None):
  red_cells=red_cells or set();parts=['<div class="table-scroll"><table class="data-table"><thead><tr>']
  display=lambda v:fa(v) if language()=='fa' else str(v)
  parts+=['<th>'+html.escape(display(h))+'</th>' for h in headers];parts.append('</tr></thead><tbody>')
  for i,row in enumerate(rows):
   parts.append('<tr>')
-  for j,v in enumerate(row):parts.append('<td'+(' class="estimated"' if (i,j) in red_cells else '')+'><bdi>'+html.escape(display('—' if v is None else v))+'</bdi></td>')
+  for j,v in enumerate(row):parts.append('<td'+(' class="forecast"' if green_cells and (i,j) in green_cells else ' class="estimated"' if (i,j) in red_cells else '')+'><bdi>'+html.escape(display('—' if v is None else v))+'</bdi></td>')
   parts.append('</tr>')
  parts.append('</tbody></table></div>');return ''.join(parts)
-def kpi(label,value,sub='',estimated=False):return f'<div class="kpi"><div class="label">{html.escape(label)}</div><div class="value {"estimated" if estimated else ""}">{html.escape(str(value))}</div><div class="sub">{html.escape(sub)}</div></div>'
+def kpi(label,value,sub='',estimated=False,forecast=False):return f'<div class="kpi"><div class="label">{html.escape(label)}</div><div class="value {"forecast" if forecast else "estimated" if estimated else ""}">{html.escape(str(value))}</div><div class="sub">{html.escape(sub)}</div></div>'
 def footer():
  faculty=L('دانشکده مدیریت، علم و فناوری، دانشگاه صنعتی امیرکبیر','Faculty of Management, Science and Technology, Amirkabir University of Technology')
  credit=L('طراحی و پیاده‌سازی توسط','Designed and implemented by');nima=L('نیما علاقه‌بند','Nima Alagheband');amir=L('و امیرعباس عموزاده','and Amirabbas Amouzadeh')

@@ -1,0 +1,122 @@
+﻿country,indicator,year,estimated_value,method,method_fa,gap_kind,gap_length,match,validation_points,validation_MAE,diagnostic_lower,diagnostic_upper,status
+IRN,IP.PAT.RESD,2015,14306.5,weighted,میانگین‌گیری وزنی,internal,1,matched,8,1437.1875,12054.45,16558.55,estimated
+IRN,IP.JRN.ARTC.SC,2024,58167.37702753657,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,2,matched,32,3080.3932640068374,52349.08739178496,63985.666663288175,estimated
+IRN,IP.JRN.ARTC.SC,2025,59710.87430958564,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,2,matched,32,3080.3932640068374,53892.58467383403,65529.16394533725,estimated
+IRN,IT.NET.BBND.P2,2005,0.0,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,leading,1,matched,8,0.6130871520009777,0.0,0.9680088388904693,estimated
+IRN,IT.NET.BBND.P2,2025,12.549601724842088,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,1,matched,24,1.0961415630302447,10.268127874103797,14.831075575580378,estimated
+IRN,IT.CEL.SETS.P2,2025,183.2205841580449,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,1,matched,24,10.261799588136855,159.045158926019,207.39600939007076,estimated
+IRN,IT.NET.USER.ZS,2025,89.38588936386506,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,1,matched,24,6.0383557398841985,79.27999924065963,99.49177948707049,estimated
+IRN,EG.ELC.LOSS.ZS,2025,9.13292293961522,trend_curve,منحنی روند,trailing,1,matched,24,1.3588587064909725,6.902333671462716,11.363512207767723,estimated
+IRN,IT.MLT.MAIN.P2,2025,31.595335695096487,local_trend,روند محلیِ تعدیل‌شده,trailing,1,matched,24,1.6153540058662474,28.53292303195318,34.65774835823979,estimated
+IRN,EG.ELC.ACCS.ZS,2025,99.92535722727503,trend_curve,منحنی روند,trailing,1,matched,24,0.12262500989829365,99.63508105988427,100.0,estimated
+IRN,IT.NET.SECR.P6,2005,0.0,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,leading,5,matched,40,579.3765333852836,0.0,3097.9408331005443,estimated
+IRN,IT.NET.SECR.P6,2006,0.0,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,leading,5,matched,40,579.3765333852836,0.0,3097.9408331005443,estimated
+IRN,IT.NET.SECR.P6,2007,0.0,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,leading,5,matched,40,579.3765333852836,0.0,3097.9408331005443,estimated
+IRN,IT.NET.SECR.P6,2008,0.0,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,leading,5,matched,40,579.3765333852836,0.0,3097.9408331005443,estimated
+IRN,IT.NET.SECR.P6,2009,0.0,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,leading,5,matched,40,579.3765333852836,0.0,3097.9408331005443,estimated
+IRN,IT.NET.SECR.P6,2025,8252.912541078726,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,1,matched,24,1086.9796423232056,5277.99324728041,11227.83183487704,estimated
+IRN,NV.IND.MANF.ZS,2025,21.304974030525337,local_trend,روند محلیِ تعدیل‌شده,trailing,1,matched,24,2.4131885094827297,15.585618806276551,27.024329254774123,estimated
+IRN,NY.GDP.TOTL.RT.ZS,2022,27.923138664828365,trend_curve,منحنی روند,trailing,4,matched,48,6.498491826296997,14.209063850973537,41.637213478683194,estimated
+IRN,NY.GDP.TOTL.RT.ZS,2023,29.836798188985764,trend_curve,منحنی روند,trailing,4,matched,48,6.498491826296997,16.12272337513094,43.55087300284059,estimated
+IRN,NY.GDP.TOTL.RT.ZS,2024,32.083254575659936,trend_curve,منحنی روند,trailing,4,matched,48,6.498491826296997,18.369179761805107,45.797329389514765,estimated
+IRN,NY.GDP.TOTL.RT.ZS,2025,34.6974399029048,trend_curve,منحنی روند,trailing,4,matched,48,6.498491826296997,20.98336508904997,48.411514716759626,estimated
+IRN,PA.NUS.FCRF,2024,43739.46887431753,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,2,matched,32,4619.520110982624,29795.060367927355,57683.8773807077,estimated
+IRN,PA.NUS.FCRF,2025,44955.13233654214,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,2,matched,32,4619.520110982624,31010.72383015197,58899.540842932314,estimated
+IRN,SE.TER.ENRR.FE,2023,58.454505026463025,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,3,matched,40,8.199312821762595,39.64648149275891,77.26252856016714,estimated
+IRN,SE.TER.ENRR.FE,2024,58.80635601485801,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,3,matched,40,8.199312821762595,39.998332481153895,77.61437954856213,estimated
+IRN,SE.TER.ENRR.FE,2025,59.158207003253004,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,3,matched,40,8.199312821762595,40.350183469548895,77.96623053695711,estimated
+IRN,SL.UEM.NEET.ZS,2025,23.39064260633529,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,1,matched,24,0.9325239757229499,21.218715380389504,25.562569832281078,estimated
+IRN,SE.TER.ENRR,2023,57.430515281348164,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,3,matched,40,9.424025448828157,33.86004628216741,81.00098428052891,estimated
+IRN,SE.TER.ENRR,2024,57.3253984023377,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,3,matched,40,9.424025448828157,33.75492940315694,80.89586740151844,estimated
+IRN,SE.TER.ENRR,2025,57.22028152332723,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,3,matched,40,9.424025448828157,33.649812524146476,80.79075052250798,estimated
+IRN,IP.PAT.NRES,2015,410.5,weighted,میانگین‌گیری وزنی,internal,1,matched,8,54.0,312.8,508.2,estimated
+IRN,TX.MNF.TECH.ZS.UN,2025,37.12993925402234,local_trend,روند محلیِ تعدیل‌شده,trailing,1,matched,24,8.29695187978547,19.48038546651535,54.77949304152933,estimated
+IRN,SP.DYN.LE00.IN,2025,76.84861745072332,trend_curve,منحنی روند,trailing,1,matched,24,0.9721098876139832,73.69978502971104,79.99744987173561,estimated
+IRN,EN.GHG.CO2.PC.CE.AR5,2025,9.234300025485162,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,1,matched,24,0.289111552058842,8.684395664717892,9.784204386252432,estimated
+IRN,EG.FEC.RNEW.ZS,2022,0.9216806710947327,local_trend,روند محلیِ تعدیل‌شده,trailing,4,matched,48,0.11929512509439572,0.5415766619322048,1.3017846802572608,estimated
+IRN,EG.FEC.RNEW.ZS,2023,0.9217770211355092,local_trend,روند محلیِ تعدیل‌شده,trailing,4,matched,48,0.11929512509439572,0.5416730119729812,1.3018810302980373,estimated
+IRN,EG.FEC.RNEW.ZS,2024,0.9217340587283201,local_trend,روند محلیِ تعدیل‌شده,trailing,4,matched,48,0.11929512509439572,0.5416300495657922,1.301838067890848,estimated
+IRN,EG.FEC.RNEW.ZS,2025,0.9216491130229963,local_trend,روند محلیِ تعدیل‌شده,trailing,4,matched,48,0.11929512509439572,0.5415451038604684,1.3017531221855243,estimated
+IRN,EG.ELC.RNEW.ZS,2022,5.775978952102402,local_trend,روند محلیِ تعدیل‌شده,trailing,4,matched,48,1.5060442944029022,1.2143860494682786,10.337571854736524,estimated
+IRN,EG.ELC.RNEW.ZS,2023,5.876735734062068,local_trend,روند محلیِ تعدیل‌شده,trailing,4,matched,48,1.5060442944029022,1.315142831427945,10.438328636696191,estimated
+IRN,EG.ELC.RNEW.ZS,2024,5.938901136187702,local_trend,روند محلیِ تعدیل‌شده,trailing,4,matched,48,1.5060442944029022,1.3773082335535793,10.500494038821826,estimated
+IRN,EG.ELC.RNEW.ZS,2025,5.9816091948231636,local_trend,روند محلیِ تعدیل‌شده,trailing,4,matched,48,1.5060442944029022,1.4200162921890405,10.543202097457286,estimated
+IRN,SH.XPD.CHEX.GD.ZS,2024,5.691970290412581,local_trend,روند محلیِ تعدیل‌شده,trailing,2,matched,32,1.117236637712156,3.4814173239565127,7.9025232568686485,estimated
+IRN,SH.XPD.CHEX.GD.ZS,2025,5.668590083256348,local_trend,روند محلیِ تعدیل‌شده,trailing,2,matched,32,1.117236637712156,3.4580371168002797,7.8791430497124155,estimated
+IRN,EG.USE.PCAP.KG.OE,2025,3548.163378314837,trend_curve,منحنی روند,trailing,1,matched,24,87.85770332375017,3363.0696362672943,3733.2571203623793,estimated
+IRN,TX.VAL.TECH.CD,2005,505873711.25692415,local_trend,روند محلیِ تعدیل‌شده,leading,6,matched,12,106532784.33471753,346838563.30849516,664908859.2053531,estimated
+IRN,TX.VAL.TECH.CD,2006,507252428.9751587,local_trend,روند محلیِ تعدیل‌شده,leading,6,matched,12,106532784.33471753,348217281.0267297,666287576.9235877,estimated
+IRN,TX.VAL.TECH.CD,2007,509184356.0522304,local_trend,روند محلیِ تعدیل‌شده,leading,6,matched,12,106532784.33471753,350149208.10380137,668219504.0006595,estimated
+IRN,TX.VAL.TECH.CD,2008,512030072.2849648,local_trend,روند محلیِ تعدیل‌شده,leading,6,matched,12,106532784.33471753,352994924.3365358,671065220.2333938,estimated
+IRN,TX.VAL.TECH.CD,2009,516517743.52895105,local_trend,روند محلیِ تعدیل‌شده,leading,6,matched,12,106532784.33471753,357482595.58052206,675552891.47738,estimated
+IRN,TX.VAL.TECH.CD,2010,524337834.07209444,local_trend,روند محلیِ تعدیل‌شده,leading,6,matched,12,106532784.33471753,365302686.12366545,683372982.0205234,estimated
+IRN,TX.VAL.TECH.CD,2012,469460488.61029977,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,internal,1,matched,8,33414118.854589686,398872827.1588286,540048150.0617709,estimated
+IRN,TX.VAL.TECH.CD,2023,102207620.41668816,trend_curve,منحنی روند,trailing,3,matched,20,43411318.98428001,4610062.386815831,199805178.4465605,estimated
+IRN,TX.VAL.TECH.CD,2024,89590026.36090133,trend_curve,منحنی روند,trailing,3,matched,20,43411318.98428001,0.0,187187584.39077365,estimated
+IRN,TX.VAL.TECH.CD,2025,78537966.25006227,trend_curve,منحنی روند,trailing,3,matched,20,43411318.98428001,0.0,176135524.27993459,estimated
+IRN,GB.XPD.RSDV.GD.ZS,2007,0.4468427068748472,trend_curve,منحنی روند,internal,1,matched,1,0.1602395986705195,0.28660310820432766,0.6070823055453667,estimated
+IRN,GB.XPD.RSDV.GD.ZS,2011,0.3960974815359829,trend_curve,منحنی روند,internal,1,matched,1,0.1602395986705195,0.2358578828654634,0.5563370802065024,estimated
+IRN,GB.XPD.RSDV.GD.ZS,2014,0.42575430839282147,trend_curve,منحنی روند,internal,1,matched,1,0.1602395986705195,0.26551470972230196,0.585993907063341,estimated
+IRN,GB.XPD.RSDV.GD.ZS,2016,0.47980607190687874,trend_curve,منحنی روند,internal,1,matched,1,0.1602395986705195,0.3195664732363592,0.6400456705773983,estimated
+IRN,GB.XPD.RSDV.GD.ZS,2018,0.5661830286271937,trend_curve,منحنی روند,internal,1,matched,1,0.1602395986705195,0.4059434299566742,0.7264226272977132,estimated
+IRN,GB.XPD.RSDV.GD.ZS,2020,0.6923923179366102,trend_curve,منحنی روند,internal,1,matched,1,0.1602395986705195,0.5321527192660906,0.8526319166071297,estimated
+IRN,GB.XPD.RSDV.GD.ZS,2022,0.7443778260869566,weighted,میانگین‌گیری وزنی,trailing,4,shorter_gap_fallback,2,0.3529502631578948,0.24391630279582932,1.2448393493780838,estimated
+IRN,GB.XPD.RSDV.GD.ZS,2023,0.7494936363636363,weighted,میانگین‌گیری وزنی,trailing,4,shorter_gap_fallback,2,0.3529502631578948,0.24903211307250905,1.2499551596547636,estimated
+IRN,GB.XPD.RSDV.GD.ZS,2024,0.7518914084507042,weighted,میانگین‌گیری وزنی,trailing,4,shorter_gap_fallback,2,0.3529502631578948,0.251429885159577,1.2523529317418314,estimated
+IRN,GB.XPD.RSDV.GD.ZS,2025,0.753273076923077,weighted,میانگین‌گیری وزنی,trailing,4,shorter_gap_fallback,2,0.3529502631578948,0.25281155363194974,1.2537346002142042,estimated
+IRN,SWIID.GINI.DISP,2024,35.25346886336306,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,2,matched,32,0.747262496544548,33.444189524008635,37.062748202717486,estimated
+IRN,SWIID.GINI.DISP,2025,35.141761357500094,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,2,matched,32,0.747262496544548,33.33248201814567,36.95104069685452,estimated
+EGY,IP.PAT.RESD,2006,472.0,weighted,میانگین‌گیری وزنی,internal,1,matched,8,77.0625,329.70000000000005,614.3,estimated
+EGY,IP.JRN.ARTC.SC,2024,24805.260837063397,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,2,matched,32,1397.5015800072106,20632.44534916113,28978.076324965663,estimated
+EGY,IP.JRN.ARTC.SC,2025,26426.79464293627,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,2,matched,32,1397.5015800072106,22253.979155034005,30599.610130838537,estimated
+EGY,IT.NET.BBND.P2,2025,14.055680367593244,trend_curve,منحنی روند,trailing,1,matched,24,0.5745984323314444,12.942205608891507,15.16915512629498,estimated
+EGY,IT.CEL.SETS.P2,2025,97.70269160686503,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,1,matched,24,13.348862316586771,67.68880631707682,127.71657689665324,estimated
+EGY,IT.NET.USER.ZS,2025,78.77168232135769,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,1,matched,24,4.321326187182877,67.29446957946226,90.24889506325312,estimated
+EGY,EG.ELC.LOSS.ZS,2025,20.24728413684053,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,1,matched,24,2.3317640017859245,15.64820810739969,24.84636016628137,estimated
+EGY,IT.MLT.MAIN.P2,2025,11.844743660177452,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,1,matched,24,1.5594623268380885,8.63943183121208,15.050055489142823,estimated
+EGY,EG.ELC.ACCS.ZS,2025,100.0,trend_curve,منحنی روند,trailing,1,matched,24,0.26301354693083506,99.35776092305018,100.0,estimated
+EGY,IT.NET.SECR.P6,2005,0.0,trend_curve,منحنی روند,leading,5,matched,40,6.058833224205093,0.0,10.593283128125915,estimated
+EGY,IT.NET.SECR.P6,2006,0.0,trend_curve,منحنی روند,leading,5,matched,40,6.058833224205093,0.0,10.593283128125915,estimated
+EGY,IT.NET.SECR.P6,2007,0.0,trend_curve,منحنی روند,leading,5,matched,40,6.058833224205093,0.0,10.593283128125915,estimated
+EGY,IT.NET.SECR.P6,2008,0.0,trend_curve,منحنی روند,leading,5,matched,40,6.058833224205093,0.0,10.593283128125915,estimated
+EGY,IT.NET.SECR.P6,2009,0.0,trend_curve,منحنی روند,leading,5,matched,40,6.058833224205093,0.0,10.593283128125915,estimated
+EGY,IT.NET.SECR.P6,2025,85.51478419019281,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,1,matched,24,7.686771433015333,67.04296480037137,103.98660358001426,estimated
+EGY,CM.MKT.LCAP.GD.ZS,2005,86.19400218393983,weighted,میانگین‌گیری وزنی,leading,1,matched,8,4.3276804491964835,78.58397910650451,93.80402526137514,estimated
+EGY,NY.GDP.TOTL.RT.ZS,2022,3.633870862505523,trend_curve,منحنی روند,trailing,4,matched,48,2.5782256450382244,0.0,8.758331643116119,estimated
+EGY,NY.GDP.TOTL.RT.ZS,2023,3.2576114379498935,trend_curve,منحنی روند,trailing,4,matched,48,2.5782256450382244,0.0,8.38207221856049,estimated
+EGY,NY.GDP.TOTL.RT.ZS,2024,2.9044506090067257,trend_curve,منحنی روند,trailing,4,matched,48,2.5782256450382244,0.0,8.02891138961732,estimated
+EGY,NY.GDP.TOTL.RT.ZS,2025,2.573034538685167,trend_curve,منحنی روند,trailing,4,matched,48,2.5782256450382244,0.0,7.697495319295763,estimated
+EGY,SL.UEM.NEET.ZS,2005,30.421070568258017,local_trend,روند محلیِ تعدیل‌شده,leading,3,matched,24,2.18749539144403,25.813565999451903,35.02857513706413,estimated
+EGY,SL.UEM.NEET.ZS,2006,30.407511533376784,local_trend,روند محلیِ تعدیل‌شده,leading,3,matched,24,2.18749539144403,25.80000696457067,35.0150161021829,estimated
+EGY,SL.UEM.NEET.ZS,2007,30.383327692385603,local_trend,روند محلیِ تعدیل‌شده,leading,3,matched,24,2.18749539144403,25.775823123579492,34.99083226119171,estimated
+EGY,SL.UEM.NEET.ZS,2025,24.82762349778263,local_trend,روند محلیِ تعدیل‌شده,trailing,1,matched,24,2.0753749109368202,20.50829843217197,29.146948563393288,estimated
+EGY,IP.PAT.NRES,2006,1306.0935495057058,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,internal,1,matched,8,54.09287002625257,1192.8727761164364,1419.3143228949752,estimated
+EGY,TX.MNF.TECH.ZS.UN,2025,34.87917863952069,weighted,میانگین‌گیری وزنی,trailing,1,matched,24,4.3113970559091,23.470965446006453,46.287391833034924,estimated
+EGY,SP.DYN.LE00.IN,2025,71.38640570264297,trend_curve,منحنی روند,trailing,1,matched,24,0.6324372127513224,69.85395161862279,72.91885978666316,estimated
+EGY,EN.GHG.CO2.PC.CE.AR5,2025,2.4366107224772486,local_trend,روند محلیِ تعدیل‌شده,trailing,1,matched,24,0.07079253951283565,2.2630839901152346,2.6101374548392626,estimated
+EGY,EG.FEC.RNEW.ZS,2022,6.18535566206141,trend_curve,منحنی روند,trailing,4,matched,48,0.4352835790648975,4.8511424585952,7.519568865527619,estimated
+EGY,EG.FEC.RNEW.ZS,2023,6.405460605504928,trend_curve,منحنی روند,trailing,4,matched,48,0.4352835790648975,5.071247402038718,7.739673808971137,estimated
+EGY,EG.FEC.RNEW.ZS,2024,6.65569754971552,trend_curve,منحنی روند,trailing,4,matched,48,0.4352835790648975,5.32148434624931,7.98991075318173,estimated
+EGY,EG.FEC.RNEW.ZS,2025,6.93779624824105,trend_curve,منحنی روند,trailing,4,matched,48,0.4352835790648975,5.60358304477484,8.272009451707259,estimated
+EGY,EG.ELC.RNEW.ZS,2022,10.714760047776654,trend_curve,منحنی روند,trailing,4,matched,48,1.6131569367846788,7.525635991341678,13.90388410421163,estimated
+EGY,EG.ELC.RNEW.ZS,2023,11.245897756419712,trend_curve,منحنی روند,trailing,4,matched,48,1.6131569367846788,8.056773699984737,14.435021812854687,estimated
+EGY,EG.ELC.RNEW.ZS,2024,11.865166451706552,trend_curve,منحنی روند,trailing,4,matched,48,1.6131569367846788,8.676042395271576,15.054290508141527,estimated
+EGY,EG.ELC.RNEW.ZS,2025,12.579626576109288,trend_curve,منحنی روند,trailing,4,matched,48,1.6131569367846788,9.390502519674312,15.768750632544263,estimated
+EGY,SH.XPD.CHEX.GD.ZS,2024,4.752927461323161,local_trend,روند محلیِ تعدیل‌شده,trailing,2,matched,32,0.37751257490611834,4.067726793245188,5.438128129401133,estimated
+EGY,SH.XPD.CHEX.GD.ZS,2025,4.7499095779633596,local_trend,روند محلیِ تعدیل‌شده,trailing,2,matched,32,0.37751257490611834,4.064708909885387,5.435110246041332,estimated
+EGY,EG.USE.PCAP.KG.OE,2025,876.6137154809256,local_trend,روند محلیِ تعدیل‌شده,trailing,1,matched,24,35.38567027307368,811.7578624938019,941.4695684680494,estimated
+EGY,TX.VAL.TECH.CD,2005,68284724.82475202,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,leading,3,matched,24,81510298.8551271,0.0,236677922.82475203,estimated
+EGY,TX.VAL.TECH.CD,2006,77449602.32597256,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,leading,3,matched,24,81510298.8551271,0.0,245842800.32597256,estimated
+EGY,TX.VAL.TECH.CD,2007,86613006.863328,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,leading,3,matched,24,81510298.8551271,0.0,255006204.86332798,estimated
+EGY,TX.VAL.TECH.CD,2025,963382181.9120793,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,1,matched,24,109836839.70771877,676673790.0228517,1250090573.801307,estimated
+EGY,GB.XPD.RSDV.GD.ZS,2025,1.073089450291036,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,1,matched,24,0.07356959479468264,0.9035887829011897,1.2425901176808822,estimated
+EGY,SWIID.GINI.DISP,2024,32.19583548320913,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,2,matched,32,0.5342197530245512,30.865418515844162,33.5262524505741,estimated
+EGY,SWIID.GINI.DISP,2025,32.48507623408275,state_space,وضعیت پنهان؛ فیلتر و هموارساز کالمن,trailing,2,matched,32,0.5342197530245512,31.15465926671778,33.815493201447715,estimated
+IRN,ARTICLES_PM,2024,635.2387674743758,derived,محاسبه از ورودی تخمینی,derived,,inherited,,,,,derived_from_estimate
+IRN,ARTICLES_PM,2025,646.0979507761684,derived,محاسبه از ورودی تخمینی,derived,,inherited,,,,,derived_from_estimate
+IRN,PATENT_NR_R,2015,0.028693251319330374,derived,محاسبه از ورودی تخمینی,derived,,inherited,,,,,derived_from_estimate
+IRN,PATENTS_PM,2015,173.16158892633425,derived,محاسبه از ورودی تخمینی,derived,,inherited,,,,,derived_from_estimate
+EGY,ARTICLES_PM,2024,212.85079477559546,derived,محاسبه از ورودی تخمینی,derived,,inherited,,,,,derived_from_estimate
+EGY,ARTICLES_PM,2025,223.2634013082581,derived,محاسبه از ورودی تخمینی,derived,,inherited,,,,,derived_from_estimate
+EGY,PATENT_NR_R,2006,2.767147350647682,derived,محاسبه از ورودی تخمینی,derived,,inherited,,,,,derived_from_estimate
+EGY,PATENTS_PM,2006,5.707348245932973,derived,محاسبه از ورودی تخمینی,derived,,inherited,,,,,derived_from_estimate

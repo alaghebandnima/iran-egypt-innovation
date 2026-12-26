@@ -8,7 +8,7 @@ from i18n import set_language
 
 class AssistantTests(unittest.TestCase):
  @classmethod
- def setUpClass(cls):cls.data=load_data(ROOT/'data/panel_2005_2024/analysis_with_estimates.json')
+ def setUpClass(cls):cls.data=load_data(ROOT/'data/panel_2005_2025/analysis_with_estimates.json')
  def setUp(self):set_language('fa')
  def tearDown(self):set_language('fa')
  def test_generated_prose_replaces_menu_selection(self):
@@ -50,7 +50,7 @@ class AssistantTests(unittest.TestCase):
   self.assertFalse(grounded_answer(self.data,'UNKNOWN.SERIES','IP.PAT.RESD')['needs_model'])
   self.assertFalse(grounded_answer(self.data,'پتنت در ۲۰۳۰ چقدر است؟','IP.PAT.RESD')['needs_model'])
  def test_source_coverage_is_not_filled_coverage(self):
-  g=grounded_answer(self.data,'داده موجود است؟','GB.XPD.RSDV.GD.ZS');self.assertIn('11',g['context_facts'][0]['text']);self.assertIn('9',g['context_facts'][0]['text'])
+  g=grounded_answer(self.data,'داده موجود است؟','GB.XPD.RSDV.GD.ZS');self.assertIn('11',g['context_facts'][0]['text']);self.assertIn('10',g['context_facts'][0]['text'])
 
  def test_maximum_is_computed_not_invented(self):
   g=grounded_answer(self.data,'بیشترین پتنت ایران در کدام سال است؟','IP.PAT.RESD')

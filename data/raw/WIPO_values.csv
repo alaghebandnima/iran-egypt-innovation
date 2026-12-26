@@ -39,3 +39,9 @@ EGY,GII.RANK,2021,94,source_reported,WIPO GII historical edition ranks,https://w
 EGY,GII.RANK,2022,89,source_reported,WIPO GII historical edition ranks,https://www.wipo.int/edocs/gii-ranking/2026/eg.pdf,WIPO_values.csv,2026-11-12
 EGY,GII.RANK,2023,86,source_reported,WIPO GII historical edition ranks,https://www.wipo.int/edocs/gii-ranking/2026/eg.pdf,WIPO_values.csv,2026-11-12
 EGY,GII.RANK,2024,86,source_reported,WIPO GII historical edition ranks,https://www.wipo.int/edocs/gii-ranking/2026/eg.pdf,WIPO_values.csv,2026-11-12
+IRN,IP.PAT.RESD,2025,11091,source_reported,WIPO statistical country profile 2025,https://www.wipo.int/edocs/statistics-country-profile/en/ir.pdf,WIPO_values.csv,2026-12-17
+IRN,IP.PAT.NRES,2025,284,source_reported,WIPO statistical country profile 2025,https://www.wipo.int/edocs/statistics-country-profile/en/ir.pdf,WIPO_values.csv,2026-12-17
+IRN,GII.RANK,2025,70,source_reported,WIPO GII historical edition ranks,https://www.wipo.int/edocs/gii-ranking/2026/ir.pdf,WIPO_values.csv,2026-12-17
+EGY,IP.PAT.RESD,2025,519,source_reported,WIPO statistical country profile 2025,https://www.wipo.int/edocs/statistics-country-profile/en/eg.pdf,WIPO_values.csv,2026-12-17
+EGY,IP.PAT.NRES,2025,1284,source_reported,WIPO statistical country profile 2025,https://www.wipo.int/edocs/statistics-country-profile/en/eg.pdf,WIPO_values.csv,2026-12-17
+EGY,GII.RANK,2025,86,source_reported,WIPO GII historical edition ranks,https://www.wipo.int/edocs/gii-ranking/2026/eg.pdf,WIPO_values.csv,2026-12-17

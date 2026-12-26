@@ -2,7 +2,7 @@ import json,pathlib,sys,unittest,re
 sys.path.insert(0,str(pathlib.Path(__file__).resolve().parents[1]))
 from i18n import set_language,metric_name,metric_note
 from engine import grounded_answer,series
-R=pathlib.Path(__file__).resolve().parents[2];P=R/'data/panel_2005_2024'
+R=pathlib.Path(__file__).resolve().parents[2];P=R/'data/panel_2005_2025'
 class RestoredMetricsTests(unittest.TestCase):
  @classmethod
  def setUpClass(cls):
@@ -12,11 +12,11 @@ class RestoredMetricsTests(unittest.TestCase):
   for code,counts in [('TX.VAL.TECH.CD',(11,17)),('GB.XPD.RSDV.GD.ZS',(11,20)),('SWIID.GINI.DISP',(19,19))]:
    for co,n in zip(['IRN','EGY'],counts):
     self.assertEqual(sum(r['value'] is not None for r in series(self.source,code,co)),n)
-    rows=series(self.analysis,code,co);self.assertEqual(sum(r['is_estimated'] for r in rows),20-n);self.assertTrue(all(r['value'] is not None for r in rows))
+    rows=series(self.analysis,code,co);self.assertEqual(sum(r['is_estimated'] for r in rows),21-n);self.assertTrue(all(r['value'] is not None for r in rows))
  def test_swiid_se_and_source_estimate_provenance(self):
   for co in ['IRN','EGY']:
    rows=series(self.analysis,'SWIID.GINI.DISP',co)
-   for r in rows[:-1]:
+   for r in rows[:-2]:
     self.assertTrue(r['source_is_estimated']);self.assertFalse(r['is_estimated']);self.assertGreater(r['source_standard_error'],0)
    self.assertTrue(rows[-1]['is_estimated']);self.assertIsNone(rows[-1]['source_standard_error'])
  def test_english_names_notes_and_answer(self):

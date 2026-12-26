@@ -79,14 +79,16 @@ def make_folds(values,kind,length,max_folds=8):
    if a-1 not in values or a+length not in values:continue
    train={y:v for y,v in values.items() if y not in target}
   elif kind=='leading':train={y:v for y,v in values.items() if y>a+length-1}
-  else:train={y:v for y,v in values.items() if y<a}
+  else:
+   if a-1 not in values:continue
+   train={y:v for y,v in values.items() if y<a}
   if len(train)>=3:folds.append((train,target))
  if len(folds)>max_folds:folds=[folds[i] for i in sorted(set(np.linspace(0,len(folds)-1,max_folds).round().astype(int)))]
  return folds
 def validation_folds(values,kind,length,max_folds=8):
  exact=make_folds(values,kind,length,max_folds)
  if exact:return exact,'matched',length
- for k in range(min(length-1,3),0,-1):
+ for k in range(length-1,0,-1):
   fs=make_folds(values,kind,k,max_folds)
   if fs:return fs,'shorter_gap_fallback',k
  # Sparse source years: hide a known observation but preserve direction.
@@ -109,12 +111,19 @@ def select_method(values,kind,length,code,max_folds=8):
     error=pred[t]-values[t];rows.append(dict(fold=fold_id,year=t,actual=values[t],predicted=pred[t],method=method,absolute_error=abs(error),squared_error=error*error,normalized_error=abs(error)/norm,training_years=';'.join(map(str,sorted(training))),masked_years=';'.join(map(str,targets))))
   if failed or not rows:continue
   trials.extend(rows);scores.append(dict(method=method,MAE=statistics.mean(r['absolute_error'] for r in rows),RMSE=math.sqrt(statistics.mean(r['squared_error'] for r in rows)),normalized_MAE=statistics.mean(r['normalized_error'] for r in rows),validation_points=len(rows),folds=len(folds)))
- chosen=min(scores,key=lambda x:(x['MAE'],METHODS.index(x['method'])))['method'] if scores else 'weighted'
+ for score in scores:
+  score['stable']=True
+  if kind=='trailing':
+   lo,hi=min(values.values()),max(values.values())
+   span=max(hi-lo,abs(hi)*1e-8,1e-10)
+   path=fit_predict(values,range(max(values)+1,max(values)+length+1),score['method'],code)
+   score['stable']=all(lo-span<=p<=hi+span for p in path.values())
+ chosen=min((s for s in scores if s['stable']),key=lambda x:(x['MAE'],METHODS.index(x['method'])))['method'] if scores else 'weighted'
  return dict(method=chosen,scores=scores,trials=trials,match=match,validated_length=validated_length,folds=len(folds))
 def nested_audit(values,kind,length,code,max_outer=3):
  folds,match,_=validation_folds(values,kind,length,max_outer);result=[]
  for i,(train,targets) in enumerate(folds):
-  inner=select_method(train,kind,length,code,max_folds=5);pred=fit_predict(train,targets,inner['method'],code);scale=max(statistics.mean(abs(v) for v in train.values()),1e-9)
+  inner=select_method(train,kind,length+(2 if kind=='trailing' else 0),code,max_folds=8);pred=fit_predict(train,targets,inner['method'],code);scale=max(statistics.mean(abs(v) for v in train.values()),1e-9)
   for t in targets:result.append(dict(outer_fold=i,year=t,actual=values[t],predicted=pred[t],method=inner['method'],absolute_error=abs(values[t]-pred[t]),normalized_error=abs(values[t]-pred[t])/scale,training_years=';'.join(map(str,sorted(train))),outer_masked_years=';'.join(map(str,targets)),inner_validation_points=sum(s['validation_points'] for s in inner['scores']),match=match))
  return result
 def build_estimates(data):
@@ -126,19 +135,20 @@ def build_estimates(data):
    if not values:continue
    for missing,kind in gaps(values,data['years']):
     if code=='GII.RANK':
-     for y in missing:unresolved.append(dict(country=country,indicator=code,year=y,reason='رتبهٔ ترتیبی با تغییر روش و تعداد کشورها؛ تخمین تاریخی معتبر از این پنج رتبه ممکن نیست.'))
+     for y in missing:unresolved.append(dict(country=country,indicator=code,year=y,reason='رتبهٔ ترتیبی با تغییر روش و تعداد کشورها؛ تخمین تاریخی معتبر از این رتبه‌ها ممکن نیست.'))
      continue
     key=(country,code,kind,len(missing))
     if key not in cache:
-     selected=select_method(values,kind,len(missing),code);cache[key]=selected
+     horizon=len(missing)+(2 if kind=='trailing' else 0)
+     selected=select_method(values,kind,horizon,code);selected['selection_horizon']=horizon;cache[key]=selected
      stamp=dict(country=country,indicator=code,gap_kind=kind,gap_length=len(missing),match=selected['match'],validated_length=selected['validated_length'])
      trials.extend(dict(**stamp,**r) for r in selected['trials']);scores.extend(dict(**stamp,**r) for r in selected['scores'])
-     if audit_count<12 and selected['folds']>=2:
+     if selected['folds']>=2:
       audits.extend(dict(country=country,indicator=code,gap_kind=kind,gap_length=len(missing),**r) for r in nested_audit(values,kind,len(missing),code));audit_count+=1
     selected=cache[key];pred=fit_predict(values,missing,selected['method'],code)
     es=[r['absolute_error'] for r in selected['trials'] if r['method']==selected['method']];q=float(np.quantile(es,.9)) if es else None
     score=next((s for s in selected['scores'] if s['method']==selected['method']),{})
-    decisions.append(dict(country=country,indicator=code,gap_kind=kind,gap_length=len(missing),target_years=';'.join(map(str,missing)),method=selected['method'],method_fa=METHOD_NAMES[selected['method']],match=selected['match'],validated_length=selected['validated_length'],validation_points=score.get('validation_points',0),validation_MAE=score.get('MAE'),source_years=len(values)))
+    decisions.append(dict(country=country,indicator=code,gap_kind=kind,gap_length=len(missing),selection_horizon=selected['selection_horizon'],target_years=';'.join(map(str,missing)),method=selected['method'],method_fa=METHOD_NAMES[selected['method']],match=selected['match'],validated_length=selected['validated_length'],validation_points=score.get('validation_points',0),validation_MAE=score.get('MAE'),source_years=len(values)))
     for y in missing:
      inflation=math.sqrt(max(1,len(missing)/selected['validated_length'])) if selected['match']!='matched' else 1.
      band=q*inflation if q is not None else None

@@ -51,7 +51,7 @@ NOTES_EN={
  'SE.TER.ENRR':'Gross enrollment ratios can exceed 100%.',
  'SL.EMP.TOTL.SP.ZS':'ILO modeled estimate; does not measure job quality.',
  'IP.PAT.NRES':'May reflect market attractiveness for foreign IP protection; does not measure domestic ownership.',
- 'GII.RANK':'This dataset contains 2020–2024 only. Rank is ordinal and affected by changes in methodology and country coverage. Rank differs from score.',
+ 'GII.RANK':'Published WIPO ranks cover 2020–2026. Rank is ordinal and affected by changes in methodology and country coverage. Rank differs from score.',
  'TX.MNF.TECH.ZS.UN':'Broader than high-technology exports; the two measures must not be added.',
  'SP.DYN.LE00.IN':'Health outcome; does not isolate the effect of innovation.',
  'EN.GHG.CO2.PC.CE.AR5':'New emissions series; not automatically spliced to the discontinued series.',
@@ -77,6 +77,7 @@ def method_name(code):
  from estimation import METHOD_NAMES
  return METHOD_NAMES.get(code,code)
 def source_status(row):
+ if row.get('is_forecast'):return L('پیش‌بینی پروژه','Project forecast')
  if row.get('is_estimated'):return L('تخمین پروژه','Project estimate')
  if row['value'] is None:return L('موجود نیست','Unavailable')
  if row.get('source_is_estimated'):return L('برآورد منتشرشدهٔ سوئید','Published SWIID estimate')

@@ -1,0 +1,3 @@
+﻿country,indicator,year,source,source_url,retrieved,value,original_value,status,is_forecast,is_estimated,source_file
+IRN,GII.RANK,2026,WIPO GII historical edition ranks,https://www.wipo.int/edocs/gii-ranking/2026/ir.pdf,2026-12-17,81,81,source_reported,False,False,WIPO_rank_2026.csv
+EGY,GII.RANK,2026,WIPO GII historical edition ranks,https://www.wipo.int/edocs/gii-ranking/2026/eg.pdf,2026-12-17,83,83,source_reported,False,False,WIPO_rank_2026.csv

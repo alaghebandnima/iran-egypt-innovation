@@ -39,3 +39,5 @@ EGY,SWIID.GINI.DISP,2021,30.9,source_estimate,SWIID 9.92 (April 2026),https://fs
 EGY,SWIID.GINI.DISP,2022,31.5,source_estimate,SWIID 9.92 (April 2026),https://fsolt.org/swiid/,SWIID_values.csv,2026-11-16,True,1.89
 EGY,SWIID.GINI.DISP,2023,32.0,source_estimate,SWIID 9.92 (April 2026),https://fsolt.org/swiid/,SWIID_values.csv,2026-11-16,True,2.13
 EGY,SWIID.GINI.DISP,2024,,missing,SWIID 9.92 (April 2026),https://fsolt.org/swiid/,SWIID_values.csv,2026-11-16,False,
+IRN,SWIID.GINI.DISP,2025,,missing,SWIID 9.92 (April 2026),https://fsolt.org/swiid/,SWIID_values.csv,2026-12-17,False,
+EGY,SWIID.GINI.DISP,2025,,missing,SWIID 9.92 (April 2026),https://fsolt.org/swiid/,SWIID_values.csv,2026-12-17,False,

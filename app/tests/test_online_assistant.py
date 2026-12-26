@@ -6,7 +6,7 @@ from i18n import set_language
 from engine import load_data,ROOT
 class OnlineTests(unittest.TestCase):
  @classmethod
- def setUpClass(cls):cls.data=load_data(ROOT/'data/panel_2005_2024/analysis_with_estimates.json')
+ def setUpClass(cls):cls.data=load_data(ROOT/'data/panel_2005_2025/analysis_with_estimates.json')
  def setUp(self):set_language('fa')
  def test_exact_short_values(self):
   g=oa.prepare(self.data,'پتنت در ۲۰۲۴ چقدر است؟','IP.PAT.RESD',2005,2024)

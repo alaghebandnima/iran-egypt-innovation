@@ -31,3 +31,8 @@ node_modules/
 # OS files
 .DS_Store
 Thumbs.db
+
+outputs/game_state/
+*.sqlite3-*
+*.sqlite-*
+*.db-*

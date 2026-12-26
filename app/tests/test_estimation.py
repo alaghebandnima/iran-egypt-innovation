@@ -4,7 +4,7 @@ from estimation import select_method,make_folds,fit_predict
 from engine import grounded_answer
 from presentation import theme_css
 from charts import trend_figure
-R=pathlib.Path(__file__).resolve().parents[2];P=R/'data/panel_2005_2024'
+R=pathlib.Path(__file__).resolve().parents[2];P=R/'data/panel_2005_2025'
 class EstimationTests(unittest.TestCase):
  @classmethod
  def setUpClass(cls):
@@ -27,7 +27,7 @@ class EstimationTests(unittest.TestCase):
  def test_minimum_error_selection(self):
   for d in self.details['decisions']:
    scores=[r for r in self.details['scores'] if all(r[k]==d[k] for k in ['country','indicator','gap_kind','gap_length'])]
-   if scores:self.assertAlmostEqual(d['validation_MAE'],min(r['MAE'] for r in scores))
+   if scores:self.assertAlmostEqual(d['validation_MAE'],min(r['MAE'] for r in scores if r['stable']))
  def test_outer_masks_no_leakage(self):
   for r in self.details['nested_audit']:self.assertFalse(set(r['training_years'].split(';'))&set(r['outer_masked_years'].split(';')))
  def test_chart_red_points(self):

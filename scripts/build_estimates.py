@@ -2,7 +2,7 @@ import sys,pathlib,json,csv,time
 R=pathlib.Path(__file__).resolve().parents[1];sys.path.insert(0,str(R/'app'))
 from estimation import build_estimates
 from presentation import unit
-P=R/'data/panel_2005_2024';d=json.loads((P/'dashboard_data.json').read_text('utf-8'));t=time.monotonic();result=build_estimates(d)
+P=R/'data/panel_2005_2025';d=json.loads((P/'dashboard_data.json').read_text('utf-8'));t=time.monotonic();result=build_estimates(d)
 for key in ['estimates','decisions','trials','scores','unresolved','nested_audit']:
  rows=result[key]
  if not rows:(P/f'estimation_{key}.csv').unlink(missing_ok=True)

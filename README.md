@@ -1,6 +1,6 @@
 # Iran–Egypt Innovation Systems
 
-A data-driven comparison of Iran and Egypt over **2005–2024**, built for the Technology and Innovation Management course at Amirkabir University of Technology.
+A data-driven comparison of Iran and Egypt over **2005–2025**, with forecasts for **2026 and 2027**. Built for the Technology and Innovation Management course at Amirkabir University of Technology.
 
 **[Live dashboard](https://innovation.alaghebandnima.ir) · [راهنمای فارسی](README_FA.md) · [Data and methodology](docs/DATA_AND_METHODS.md)**
 
@@ -10,16 +10,26 @@ A data-driven comparison of Iran and Egypt over **2005–2024**, built for the T
 
 - **55 indicators:** 51 source indicators and four calculated indicators, with definitions, units and provenance.
 - Interactive comparison charts, historical annotations and downloadable Excel workbooks.
-- A data-coverage view that keeps published values distinct from project estimates.
+- Source coverage in the estimation methodology tab. Red marks historical estimates and green marks forecasts.
+- **216 forecasts** across 54 indicators and two countries. Published WIPO ranks are kept separate.
+- Country recommendations, a downloadable comparative analysis and an interactive quiz.
 - An artificial-missingness experiment comparing weighted interpolation, regularized local trend, trend curves and a latent-state model.
 - A **local Ollama assistant** using `qwen3:4b-instruct`, with short Persian/English answers grounded in the selected indicator. Numeric results come from Python; model output is checked before display.
 - Persian RTL and English LTR layouts, dark/light themes, mobile support and two Persian PDF reports.
 
 The assistant is not a web-search or causal-inference service. A larger indicator does not automatically imply better innovation performance. Model checks reduce errors but do not replace scientific review.
 
+## Innovation Battle
+
+Open **Game**, enter a display name and answer 20 shuffled questions in 60 seconds. Each correct answer earns one point. Streak effects begin at three consecutive correct answers. Players can review their answers and replay the quiz in Persian or English.
+
+![Innovation Battle](docs/images/game.jpg)
+
+The server checks the timer and answers. The top 20 lists the best result per name. Ties favor fewer mistakes, then less time to the last correct answer. Names are self-selected and unauthenticated. A single deployment shares one SQLite database across languages. Set `INNOVATION_QUIZ_DB` to a persistent writable file for hosting. Local runs default to `outputs/game_state/scores.sqlite3` and start with an independent leaderboard. No player records are distributed.
+
 ## Run locally
 
-Use **Python 3.12** and install the official [Ollama](https://ollama.com/download) application. From the project directory:
+Use **Python 3.12**. Only the analysis assistant requires [Ollama](https://ollama.com/download). You can skip the model download for the dashboard and game. From the project directory:
 
 ```bash
 python -m venv .venv
@@ -58,7 +68,7 @@ python -m unittest discover -s app/tests -q
 python scripts/audit_active_data.py
 ```
 
-The current application has 59 tests covering source data, estimates, metric selection, generated-output checks and the shared answer cache. Run `python scripts/build_panel20.py` to rebuild the curated source tables, then `python scripts/build_estimates.py` to recalculate estimates and validation outputs. These commands rewrite generated files **in your checkout**. `python scripts/short_report.py` rebuilds the HTML reports. The included Excel files are release snapshots.
+The current application has 78 tests covering source data, estimates, metric selection, generated-output checks forecasts, quiz scoring, leaderboards and the shared answer cache. Run `python scripts/build_panel20.py` to rebuild the curated source tables, then `python scripts/build_estimates.py` to recalculate estimates and validation outputs. Run `python scripts/build_outlook.py` for the two forecast years. These commands rewrite generated files **in your checkout**. `python scripts/short_report.py` rebuilds the HTML reports. The included Excel files are release snapshots.
 
 ## Repository guide
 
@@ -66,11 +76,13 @@ The current application has 59 tests covering source data, estimates, metric sel
 |---|---|
 | `app/` | Streamlit interface, charts, estimation engine and Ollama integration |
 | `app/tests/` | Automated tests |
-| `data/panel_2005_2024/` | Source panel, completed panel and validation records |
+| `data/panel_2005_2025/` | Source panel, completed panel and validation records |
+| `data/forecast_2026_2027/` | Forecasts, method choices and validation results |
+| `outputs/local_outlook/` | [Full workbook](outputs/local_outlook/Iran_Egypt_2005_2027.xlsx), [comparative analysis](outputs/local_outlook/analytical_comparison_fa.pdf) and [methodology](outputs/local_outlook/estimation_methodology_fa.pdf) |
 | `data/raw/` | Curated source snapshots and source dictionary |
 | `scripts/` | Rebuilding and auditing the active dataset |
 | `app/assets/` | Presentation assets and PDF reports |
-| `outputs/iran_egypt_2005_2024/` | Source and completed Excel workbooks |
+| `outputs/iran_egypt_2005_2025/` | Source and completed Excel workbooks |
 
 ## Project team
 

@@ -4,14 +4,14 @@ from engine import *
 class DataTests(unittest.TestCase):
  @classmethod
  def setUpClass(cls):cls.d=load_data();cls.ix=index(cls.d)
- def test_twenty_years(self):self.assertEqual(self.d['years'],list(range(2005,2025)))
+ def test_historical_years(self):self.assertEqual(self.d['years'],list(range(2005,2026)))
  def test_unique_keys(self):self.assertEqual(len(self.ix),len(self.d['panel']))
  def test_coverage_policy(self):
   for x in self.d['coverage']:
    if x['indicator'] not in self.d['coverage_policy']['exceptions']:self.assertGreaterEqual(x['n_observations'],15)
  def test_exact_country_grid(self):
   for m in self.d['catalog']:
-   for c in ['IRN','EGY']:self.assertEqual(len([x for x in self.d['panel'] if x['country']==c and x['indicator']==m['code']]),20)
+   for c in ['IRN','EGY']:self.assertEqual(len([x for x in self.d['panel'] if x['country']==c and x['indicator']==m['code']]),21)
  def test_only_active_codes(self):
   codes={m['code'] for m in self.d['catalog']};self.assertEqual({x['indicator'] for x in self.d['panel']},codes);self.assertTrue(set(self.d['core'])<=codes)
  def test_full_metric_names(self):
@@ -27,7 +27,7 @@ class DataTests(unittest.TestCase):
  def test_shared_year_mean(self):
   s=period_summary(self.d,'IP.PAT.RESD');self.assertAlmostEqual(s['country']['EGY']['mean_common'],statistics.mean(self.ix[('EGY','IP.PAT.RESD',y)]['value'] for y in s['common_years']))
  def test_rank_exception(self):
-  for c in ['IRN','EGY']:self.assertEqual(sum(x['value'] is not None for x in series(self.d,'GII.RANK',c)),5)
+  for c in ['IRN','EGY']:self.assertEqual(sum(x['value'] is not None for x in series(self.d,'GII.RANK',c)),6)
   self.assertTrue(all(x['ratio'] is None for x in annual_comparison(self.d,'GII.RANK')))
  def test_empty_subperiod(self):self.assertEqual(period_summary(self.d,'GII.RANK',2005,2010)['common_count'],0)
  def test_unavailable_metric_guard(self):self.assertFalse(grounded_answer(self.d,'UNKNOWN.SERIES','IP.PAT.RESD')['needs_model'])
@@ -35,7 +35,7 @@ class DataTests(unittest.TestCase):
  def test_year_boundary(self):self.assertFalse(grounded_answer(self.d,'۲۰۲۶','IP.PAT.RESD')['needs_model'])
  def test_formula_reconciles(self):
   for c in ['IRN','EGY']:
-   for y in range(2005,2025):
+   for y in range(2005,2026):
     a=self.ix[(c,'IP.PAT.RESD',y)]['value'];p=self.ix[(c,'SP.POP.TOTL',y)]['value'];v=self.ix[(c,'PATENTS_PM',y)]['value']
     if a is not None:self.assertAlmostEqual(v,a/p*1e6)
  def test_model_false_evidence(self):
