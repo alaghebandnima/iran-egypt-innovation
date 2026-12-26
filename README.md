@@ -4,7 +4,7 @@ A data-driven comparison of Iran and Egypt over **2005–2025**, with forecasts 
 
 **[Live dashboard](https://innovation.alaghebandnima.ir) · [راهنمای فارسی](README_FA.md) · [Data and methodology](docs/DATA_AND_METHODS.md)**
 
-![Persian dashboard](docs/images/dashboard.jpg)
+![English dashboard showing resident patent applications in Iran and Egypt](docs/images/dashboard-en.jpg)
 
 ## What is included
 
@@ -23,7 +23,7 @@ The assistant is not a web-search or causal-inference service. A larger indicato
 
 Open **Game**, enter a display name and answer 20 shuffled questions in 60 seconds. Each correct answer earns one point. Streak effects begin at three consecutive correct answers. Players can review their answers and replay the quiz in Persian or English.
 
-![Innovation Battle](docs/images/game.jpg)
+![Innovation Battle](docs/images/game-en.jpg)
 
 The server checks the timer and answers. The top 20 lists the best result per name. Ties favor fewer mistakes, then less time to the last correct answer. Names are self-selected and unauthenticated. A single deployment shares one SQLite database across languages. Set `INNOVATION_QUIZ_DB` to a persistent writable file for hosting. Local runs default to `outputs/game_state/scores.sqlite3` and start with an independent leaderboard. No player records are distributed.
 
@@ -56,6 +56,13 @@ Open **http://localhost:8501**. Ollama must be running at `http://127.0.0.1:1143
 Optional launch helpers: `run.ps1` on Windows and `sh run.sh` on macOS/Linux.
 
 ## Resource-conscious assistant
+
+<details>
+<summary>View the Ollama assistant</summary>
+
+![Ollama analysis assistant](docs/images/assistant-en.jpg)
+
+</details>
 
 The same 4B model is retained. Requests use a 2,048-token context, batch size 128 and two CPU threads, with one active generation at a time. A bounded disk cache retains up to 64 successful responses, and the model unloads after 30 seconds of inactivity. Fresh questions are rate-limited per session. For constrained deployments, setting `LLAMA_ARG_CACHE_RAM=0` **before starting Ollama** disables extra engine prompt snapshots. The default application cache is portable; `INNOVATION_ASSISTANT_CACHE` can override its location.
 
